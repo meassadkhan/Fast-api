@@ -3,3 +3,5 @@ black
 isort
 pytest
 httpx
+pytest-mock
+pytest-asyncio

@@ -1,2 +1,12 @@
 fastapi
 uvicorn[standardpip ]
+sqlalchemy
+databases[aiosqlite]
+python-dotenv
+pydantic-settings
+rich
+asgi_correlation_id
+python-json-logger
+python-jose
+python-multipart
+passlib[bcrypt]

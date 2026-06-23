@@ -1,0 +1,31 @@
+2026-05-31T21:27:16.438Z | INFO     | social_media_api.main:17 - Hello World
+2026-05-31T21:27:16.446Z | INFO     | uvicorn.error:62 - Application startup complete.
+2026-05-31T21:27:16.448Z | INFO     | uvicorn.error:224 - Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-05-31T21:29:07.194Z | DEBUG    | social_media_api.routers.post:34 - SELECT posts.id, posts.body 
+FROM posts
+2026-05-31T21:29:07.272Z | INFO     | uvicorn.access:481 - 127.0.0.1:63117 - "GET /post HTTP/1.1" 200
+2026-05-31T21:29:15.766Z | DEBUG    | social_media_api.routers.post:34 - SELECT posts.id, posts.body 
+FROM posts
+2026-05-31T21:29:15.786Z | INFO     | uvicorn.access:481 - 127.0.0.1:49673 - "GET /post HTTP/1.1" 200
+2026-06-01T16:28:12.897Z | INFO     | [-] social_media_api.main:18 - Hello World
+2026-06-01T16:28:12.911Z | INFO     | [-] uvicorn.error:62 - Application startup complete.
+2026-06-01T16:28:12.912Z | INFO     | [-] uvicorn.error:224 - Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-06-01T16:39:30.242Z | INFO     | [c71161da] social_media_api.routers.post:25 - Creating posts
+2026-06-01T16:39:30.373Z | DEBUG    | [c71161da] social_media_api.routers.post:28 - INSERT INTO posts (body) VALUES (:body)
+2026-06-01T16:39:30.563Z | INFO     | [c71161da] uvicorn.access:481 - 127.0.0.1:63088 - "POST /post HTTP/1.1" 201
+2026-06-01T16:39:53.269Z | INFO     | [eec4d8ee] social_media_api.routers.post:25 - Creating posts
+2026-06-01T16:39:53.306Z | DEBUG    | [eec4d8ee] social_media_api.routers.post:28 - INSERT INTO posts (body) VALUES (:body)
+2026-06-01T16:39:53.354Z | INFO     | [eec4d8ee] uvicorn.access:481 - 127.0.0.1:53754 - "POST /post HTTP/1.1" 201
+{"asctime": "2026-06-02T10:59:23", "msecs": 228.0, "levelname": "INFO", "correlation_id": "-", "name": "social_media_api.main", "lineno": 18, "message": "Hello World"}
+{"asctime": "2026-06-02T10:59:23", "msecs": 242.0, "levelname": "INFO", "correlation_id": "-", "name": "uvicorn.error", "lineno": 62, "message": "Application startup complete."}
+{"asctime": "2026-06-02T10:59:23", "msecs": 245.0, "levelname": "INFO", "correlation_id": "-", "name": "uvicorn.error", "lineno": 224, "message": "Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)", "color_message": "Uvicorn running on \u001b[1m%s://%s:%d\u001b[0m (Press CTRL+C to quit)"}
+{"asctime": "2026-06-15T14:59:38", "msecs": 65.0, "levelname": "DEBUG", "correlation_id": "3bc734db", "name": "social_media_api.security", "lineno": 57, "message": "Fetching user email from database", "email": "jo**@gmail.cpm"}
+{"asctime": "2026-06-15T15:00:41", "msecs": 551.0, "levelname": "DEBUG", "correlation_id": "92f87909", "name": "social_media_api.security", "lineno": 67, "message": "Authenticate user", "email": "jo**@gmail.com"}
+{"asctime": "2026-06-15T15:00:41", "msecs": 556.0, "levelname": "DEBUG", "correlation_id": "92f87909", "name": "social_media_api.security", "lineno": 57, "message": "Fetching user email from database", "email": "jo**@gmail.com"}
+{"asctime": "2026-06-15T15:01:16", "msecs": 880.0, "levelname": "DEBUG", "correlation_id": "47a92f05", "name": "social_media_api.security", "lineno": 57, "message": "Fetching user email from database", "email": "jo**@gmail.com"}
+{"asctime": "2026-06-15T15:01:26", "msecs": 898.0, "levelname": "DEBUG", "correlation_id": "be6bb954", "name": "social_media_api.security", "lineno": 67, "message": "Authenticate user", "email": "jo**@gmail.com"}
+{"asctime": "2026-06-15T15:01:26", "msecs": 900.0, "levelname": "DEBUG", "correlation_id": "be6bb954", "name": "social_media_api.security", "lineno": 57, "message": "Fetching user email from database", "email": "jo**@gmail.com"}
+{"asctime": "2026-06-15T15:01:27", "msecs": 223.0, "levelname": "DEBUG", "correlation_id": "be6bb954", "name": "social_media_api.security", "lineno": 38, "message": "creating jwt token", "email": "jo**@gmail.com"}
+{"asctime": "2026-06-15T16:43:50", "msecs": 741.0, "levelname": "DEBUG", "correlation_id": "fbb78ec2", "name": "social_media_api.security", "lineno": 67, "message": "Authenticate user", "email": "jo**@gmail.com"}
+{"asctime": "2026-06-15T16:43:50", "msecs": 770.0, "levelname": "DEBUG", "correlation_id": "fbb78ec2", "name": "social_media_api.security", "lineno": 57, "message": "Fetching user email from database", "email": "jo**@gmail.com"}
+{"asctime": "2026-06-15T16:43:51", "msecs": 160.0, "levelname": "DEBUG", "correlation_id": "fbb78ec2", "name": "social_media_api.security", "lineno": 38, "message": "creating jwt token", "email": "jo**@gmail.com"}
